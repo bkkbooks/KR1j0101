@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR1j0101/v1
+canonical_location: https://kanripo.org/bkk/KR1j0101/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 雜字解詁一卷
+  identifiers:
+    krp: KR1j0101
+  tags:
+    kr-categories: KR1j
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1j0101.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR1j0101_001.yaml, hash: 'sha256:c85fe258928a3cb13cc0d5c21d08f4a85e1752e108ad1f29cc8a88d0b128bbb2'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1j0101_001.markers.yaml, hash: 'sha256:42cb7e5a4172686d10032799049157f99193cf4e64b271dacfbe0918688ef7b6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1j0101_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 530
+  label: 雜字解詁
+  type: section
+  level: 1
+hash: sha256:f45d40125274566c2fc14b4bc0154bc4060ab24b1d54ac0ce5ff27bebabf498c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
