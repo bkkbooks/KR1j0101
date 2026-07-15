@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1j0101/v1
 canonical_location: https://kanripo.org/bkk/KR1j0101/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 雜字解詁一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1j0101_001.yaml, hash: 'sha256:9b8eb811769da0b981c36b4bb183322657e6b0d5184ed3add103f3b72f385457'}
+  - {seq: 1, filename: KR1j0101_001.yaml, hash: 'sha256:e729d673b16d8f17a58a7a871612afad57ff8509ce10565d81b24d1d4648c8f1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1j0101_001.markers.yaml, hash: 'sha256:1af2f7a82742c37e5b4f0968ef6dedf4ae88a4562dee0ea89154e8926e898f8b'}
+  - {seq: 1, role: markers, filename: assets/KR1j0101_001.markers.yaml, hash: 'sha256:5e451fd6fa930cd7a8a29e4352958b08ecde00b13a58fc95b12c9dc3757e5718'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 雜字解詁
   type: section
   level: 1
-hash: sha256:adc86ed35e8d1dabd42dfc8ddbd48b6124133957e5eeb15dd45739c319086548
+hash: sha256:26b5b57da975d526f7e1533d1e02a9aa517744b58706e3aa2b5e64a83423a2de
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
